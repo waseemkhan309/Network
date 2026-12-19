@@ -1,7 +1,0 @@
-
-Five Reasons:
-1. Efficient client-server interaction.
-2. Troubleshooting network issues.
-3. Implement network security.
-4. Scaling application
-5. streamline deployment
