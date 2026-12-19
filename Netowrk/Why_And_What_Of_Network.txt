@@ -11,7 +11,7 @@ Five Reasons:
 Network -- Net + work [Group of minimum two devices over the internet to communication]
 Devices follow Protocols to do communication over the internet.
 
-Protocols [Rules]:
+Protocols - [Rules]
 
 
 
