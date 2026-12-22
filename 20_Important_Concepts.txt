@@ -1,0 +1,74 @@
+
+1. OSI Model
+2. Packets
+3. IP Address
+4. Router
+5. DNS
+6. Ports
+7. NAT
+8. Subnetting
+9. DHCP
+10. MAC Address
+11. ARP
+12. Switch
+13. TCP
+14. UDP
+15. HTTP/HTTPS
+16. TLS
+17. Firewalls
+18. VPN
+19. Proxies
+20. Load Balancers
+
+
+====================================================
+- TCP/IP
+- UDP
+- DNS
+- DHCP
+- HTTP / HTTPS
+- FTP
+-  SSH
+-  SMTP
+-  TLS/SSL
+-  WebSocket
+-  QUIC
+-  BGP
+
+
+=====================================================
+
+
+
+- Cookies
+- VPN
+- Cache
+- Encryption
+- Incognito
+- DNS
+- Factor Authentication (2FA)
+- HTTPS
+- Bandwidth
+- IP Address
+- Firewall
+
+
+===============================================
+
+Network Protocol:
+- DHCP
+- DNS
+- HTTP
+- HTTPS
+- TCP
+- UDP
+- SMTP
+- FTP
+
+
+================================================
+
+HUB
+Switch
+Router
+

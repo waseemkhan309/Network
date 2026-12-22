@@ -1,0 +1,69 @@
+
+IP address - Identity of device
+
+IPV4 address
+IPV6 address
+
+Dynamic vs Static IP Address?
+Public vs Private IP Address?
+
+How to get IP address?
+
+
+Min: 0.0.0.0
+Max: 255.255.255.255
+
+Network - Group of devices that should do communication
+SubNet Mask:
+- divide our IP address into two parts
+- 1. Network portion(Fixed) 2. Host portion(Dynamic)
+
+DHCP - Dynamic Host Configuration Protocol
+Assigned IPs dynamically to connected devices.
+
+[
+- DHCP - [Dynamic Host Configuration Protocol]
+Network management Protocol used to automatically assign IP Addresses and other Network settings.
+]
+
+
+Google -> Reserved IP Addresses
+
+Benefits and Drawback of public and private IP address:
+
+============================================================
+
+Practical:
+- LAN
+- WAN
+
+============================================================
+
+
+IP Address - Two parts:
+- Network ID.
+- Host ID.
+
+
+ IPv4 Address. . . . . . . . . . . : 192.168.100.22
+ Subnet Mask . . . . . . . . . . . : 255.255.255.0
+ Default Gateway . . . . . . . . . : fe80::1%18
+                                       192.168.100.1
+
+
+Public IP - [39.62.26.74]
+
+- NAT - [Network Address Translation]
+- CGNAT - [Carrier-grade NAT]
+
+
+DHCP VS Static IP Address
+DORA - [Discover, Offer, Request, Acknowledge]
+
+
+What is Packets?
+A packet is a small piece or segment of a large file.
+
+Why files send in a series of Packets?
+- 
+

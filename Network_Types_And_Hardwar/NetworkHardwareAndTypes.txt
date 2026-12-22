@@ -1,0 +1,26 @@
+
+Important Network Devices:
+1. Host - [Devices that produce data or consume data like laptop, mobile etc]
+2. Repeater - []
+3. Hub
+4. Switch
+5. Bridge
+6. Router
+7. Modem
+8. Access point
+9. Node
+
+Network Type:
+1. LAN
+2. WAN
+3. MAN
+5. CAP
+6. PAN
+7. BAN
+8. SAN
+
+Default Gateway - router address
+
+
+
+
